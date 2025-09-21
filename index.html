@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Interactive rating component</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main>
+            <div class="wrapper">
+                <img
+                    src="Star.svg"
+                    alt=""
+                    width="13.96"
+                    height="13.33"
+                    class="star"
+                />
+                <h1 class="heading">How did we do?</h1>
+                <p class="pharagraph">
+                    Please let us know how we did with your support request. All
+                    feedback is appreciated to help us improve our offering!
+                </p>
+                <div class="ratingMenu">
+                    <div
+                        class="ratingButton"
+                        id="1"
+                        onclick="chosenRating(ratingButton1, rating1)"
+                    >
+                        <p class="rating" id="rating1">1</p>
+                    </div>
+                    <div
+                        class="ratingButton"
+                        id="2"
+                        onclick="chosenRating(ratingButton2, rating2)"
+                    >
+                        <p class="rating" id="rating2">2</p>
+                    </div>
+                    <div
+                        class="ratingButton"
+                        id="3"
+                        onclick="chosenRating(ratingButton3, rating3)"
+                    >
+                        <p class="rating" id="rating3">3</p>
+                    </div>
+                    <div
+                        class="ratingButton"
+                        id="4"
+                        onclick="chosenRating(ratingButton4, rating4)"
+                    >
+                        <p class="rating" id="rating4">4</p>
+                    </div>
+                    <div
+                        class="ratingButton"
+                        id="5"
+                        onclick="chosenRating(ratingButton5, rating5)"
+                    >
+                        <p class="rating" id="rating5">5</p>
+                    </div>
+                </div>
+                <button type="submit" class="submitButton">SUBMIT</button>
+            </div>
+        </main>
+        <script src="main.js"></script>
+    </body>
+</html>

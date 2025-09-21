@@ -1,0 +1,191 @@
+body {
+    background-color: #131518;
+    font-family: 'Overpass', sans-serif;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: min(100% - 3rem, 412px);
+    background: linear-gradient(#232a34, #181e27);
+    border-radius: 15px;
+}
+
+.wrapper {
+    width: min(100% - 3rem, 341px);
+    margin-inline: auto;
+    padding-block: 24px 32px;
+}
+
+.star {
+    padding: 13.33px;
+    background-color: #262e38;
+    border-radius: 50%;
+    margin-block-end: 16px;
+}
+
+.heading {
+    font-weight: bold;
+    color: hsl(0, 0%, 100%);
+    margin-block-start: 0;
+    margin-block-end: 10px;
+    font-size: 1.5rem;
+    font-size: clamp(
+        1.5rem,
+        1.4119718309859155rem + 0.3755868544600939vw,
+        1.75rem
+    );
+}
+
+.pharagraph {
+    font-size: 0.875rem;
+    font-size: clamp(
+        0.875rem,
+        0.8529929577464789rem + 0.09389671361502347vw,
+        0.9375rem
+    );
+    color: hsl(217, 12%, 63%);
+    margin-block-start: 0px;
+    margin-block-end: 24px;
+}
+
+.ratingMenu {
+    display: flex;
+    flex-direction: row;
+    gap: 17px;
+    margin-block-end: 24px;
+}
+
+.rating {
+    font-size: 0.875rem;
+    font-size: clamp(
+        0.875rem,
+        0.8309859154929577rem + 0.18779342723004694vw,
+        1rem
+    );
+    font-weight: bold;
+    color: #969fad;
+    margin: 0;
+    position: relative;
+    top: 1.5px;
+}
+
+.ratingButton {
+    width: 42px;
+    height: 42px;
+    background-color: #262e38;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.ratingButton:hover {
+    background-color: #fc7614;
+}
+
+.ratingButton:hover p {
+    color: #262e38;
+}
+
+.submitButton {
+    letter-spacing: 1.87px;
+    font-size: 0.875rem;
+    font-size: clamp(
+        0.875rem,
+        0.8529929577464789rem + 0.09389671361502347vw,
+        0.9375rem
+    );
+    font-weight: bold;
+    width: 100%;
+    font-family: 'Overpass', sans-serif;
+    padding-block: 14px;
+    border-radius: 22.5px;
+    background-color: #fc7614;
+    color: #131518;
+    border: none;
+}
+
+.submitButton:hover {
+    background-color: #ffffff;
+    color: #262e38;
+}
+
+@media (min-width: 375px) {
+    .wrapper {
+        padding-block: 32px 32px;
+    }
+
+    .ratingMenu {
+        gap: 21px;
+    }
+
+    .ratingButton {
+        width: 51px;
+        height: 51px;
+    }
+}
+
+.wrapper2 {
+    width: min(100% - 3rem, 341px);
+    margin-inline: auto;
+    padding-block: 24px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.paymentImage {
+    width: clamp(9rem, 8.60387323943662rem + 1.6901408450704223vw, 10.125rem);
+    height: auto;
+    margin-block-end: 24px;
+}
+
+#result {
+    margin-block-start: 0;
+    color: #fc7614;
+    padding: 5px 12px;
+    border-radius: 22.5px;
+    background-color: #262e38;
+    max-width: 168px;
+    font-size: 0.875rem;
+    font-size: clamp(
+        0.875rem,
+        0.8529929577464789rem + 0.09389671361502347vw,
+        0.9375rem
+    );
+    line-height: 24px;
+    margin-block-end: 24px;
+}
+
+.tHeading {
+    margin-block-start: 0;
+    font-size: 1.5rem;
+    font-size: clamp(
+        1.5rem,
+        1.4119718309859155rem + 0.3755868544600939vw,
+        1.75rem
+    );
+    color: white;
+    font-weight: bold;
+    margin-block-end: 10px;
+}
+
+.thanksText {
+    margin: 0;
+    font-size: 0.875rem;
+    font-size: clamp(
+        0.875rem,
+        0.8529929577464789rem + 0.09389671361502347vw,
+        0.9375rem
+    );
+    line-height: 23px;
+    text-align: center;
+    color: #969fad;
+}
